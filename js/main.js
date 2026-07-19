@@ -151,3 +151,19 @@ function showNote(el, success, text) {
   el.style.color      = success ? '#1E7A3C' : '#B91C1C';
   el.scrollIntoView({behavior:'smooth', block:'nearest'});
 }
+
+// ---- Map tabs switching
+document.querySelectorAll('.map-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    const target = tab.dataset.target;
+    const parent = tab.closest('.map-container');
+    
+    // Switch active class on tab buttons
+    parent.querySelectorAll('.map-tab').forEach(t => t.classList.toggle('active', t === tab));
+    
+    // Switch active class on map iframes
+    parent.querySelectorAll('.map-iframe').forEach(iframe => {
+      iframe.classList.toggle('active', iframe.id === `map-${target}`);
+    });
+  });
+});
