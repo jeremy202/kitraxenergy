@@ -31,13 +31,13 @@ if (!empty($errors)) {
     exit;
 }
 
-$to      = 'info@noralk.com';
+$to      = 'info@kitraxenergy.com';
 $subject = 'New Enquiry from ' . $name . ($company ? ' (' . $company . ')' : '');
 $html    = build_email($name, $company, $email, $phone, $service, $message);
 
 $headers  = "MIME-Version: 1.0\r\n";
 $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
-$headers .= "From: Noralk Website <noreply@noralk.com>\r\n";
+$headers .= "From: Kitrax Energy Website <noreply@kitraxenergy.com>\r\n";
 $headers .= "Reply-To: " . $name . " <" . $email . ">\r\n";
 $headers .= "X-Mailer: PHP/" . phpversion() . "\r\n";
 
@@ -45,7 +45,7 @@ if (mail($to, $subject, $html, $headers)) {
     echo json_encode(['success' => true, 'message' => 'Your message has been sent. We\'ll respond within one business day.']);
 } else {
     http_response_code(500);
-    echo json_encode(['success' => false, 'message' => 'Could not send your message. Please email us directly at info@noralk.com.']);
+    echo json_encode(['success' => false, 'message' => 'Could not send your message. Please email us directly at info@kitraxenergy.com.']);
 }
 
 function build_email($name, $company, $email, $phone, $service, $message) {
@@ -73,7 +73,7 @@ function build_email($name, $company, $email, $phone, $service, $message) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>New Enquiry – Noralk Companies</title>
+<title>New Enquiry – Kitrax Energy</title>
 </head>
 <body style="margin:0;padding:0;background:#F0F3F8;font-family:'Segoe UI',Arial,sans-serif">
 <table width="100%" cellpadding="0" cellspacing="0" style="background:#F0F3F8;padding:32px 16px">
@@ -86,7 +86,7 @@ function build_email($name, $company, $email, $phone, $service, $message) {
           <table width="100%" cellpadding="0" cellspacing="0">
             <tr>
               <td>
-                <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:22px;font-weight:800;color:#FFFFFF;letter-spacing:-.3px">NORALK</div>
+                <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:22px;font-weight:800;color:#FFFFFF;letter-spacing:-.3px">KITRAX ENERGY</div>
                 <div style="font-size:11px;color:#7A9CC6;letter-spacing:2px;text-transform:uppercase;margin-top:2px">COMPANIES</div>
               </td>
               <td align="right">
@@ -153,8 +153,8 @@ function build_email($name, $company, $email, $phone, $service, $message) {
           <table width="100%" cellpadding="0" cellspacing="0">
             <tr>
               <td>
-                <p style="margin:0 0 4px;font-size:12px;color:#7A9CC6">Noralk Companies &nbsp;·&nbsp; Port Harcourt, Rivers State, Nigeria</p>
-                <p style="margin:0;font-size:12px;color:#4A6480">info@noralk.com &nbsp;|&nbsp; www.noralk.com</p>
+                <p style="margin:0 0 4px;font-size:12px;color:#7A9CC6">Kitrax Energy &nbsp;·&nbsp; Port Harcourt, Rivers State, Nigeria</p>
+                <p style="margin:0;font-size:12px;color:#4A6480">info@kitraxenergy.com &nbsp;|&nbsp; www.kitraxenergy.com</p>
               </td>
               <td align="right" valign="middle">
                 <p style="margin:0;font-size:10px;color:#3D5470">This email was sent<br>from your website contact form.</p>

@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0B1F3A"/><text x="32" y="44" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#fff" text-anchor="middle">N</text><path d="M26 50 L32 40 L38 50 Z" fill="#FF8C00"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Navy background square -->
+  <rect width="64" height="64" rx="12" fill="#0B1F3A"/>
+
+  <!-- Gold outer oil-drop shape (filled) -->
+  <path d="M32 6 C26 13 10 26 10 39 a22 22 0 0 0 44 0 C54 26 38 13 32 6Z" fill="#E6A817"/>
+
+  <!-- Navy inner oil-drop (slightly smaller, for depth) -->
+  <path d="M32 14 C27 20 15 30 15 39 a17 17 0 0 0 34 0 C49 30 37 20 32 14Z" fill="#0B1F3A"/>
+
+  <!-- Gold wave lines at the bottom of the drop (like logo) -->
+  <path d="M19 40 Q24 37 29 40 Q34 43 39 40 Q44 37 45 40" fill="none" stroke="#E6A817" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 45 Q25 42 30 45 Q35 48 40 45 Q43 43 44 45" fill="none" stroke="#E6A817" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Gold vertical tower (simplified oil rig) -->
+  <rect x="30" y="22" width="4" height="16" rx="1" fill="#E6A817"/>
+  <path d="M26 22 L38 22 L34 16 L30 16 Z" fill="#E6A817"/>
+  <rect x="27" y="24" width="10" height="2" rx="0.5" fill="#0B1F3A" opacity="0.4"/>
+  <rect x="27" y="28" width="10" height="2" rx="0.5" fill="#0B1F3A" opacity="0.4"/>
+</svg>

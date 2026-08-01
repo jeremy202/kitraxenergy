@@ -134,7 +134,7 @@ if (contactForm) {
       showNote(note, data.success, data.message);
       if (data.success) contactForm.reset();
     } catch (_) {
-      showNote(note, false, 'Network error. Please email us directly at info@noralk.com.');
+      showNote(note, false, 'Network error. Please email us directly at info@kitraxenergy.com.');
     } finally {
       btn.disabled = false;
       btn.style.opacity = '';
